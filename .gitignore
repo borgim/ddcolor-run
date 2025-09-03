@@ -1,0 +1,23 @@
+# Ambientes virtuais
+.venv
+.venv/*
+venv/
+env/
+
+DDColor
+out/*
+
+# Cache do Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Configs locais e IDEs
+*.env
+.vscode/
+.idea/
+
+# Logs e arquivos temporários
+*.log
+*.tmp
+
